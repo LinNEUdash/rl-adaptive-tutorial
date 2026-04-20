@@ -1,0 +1,37 @@
+{
+  "random": {
+    "final_total_reward_mean": 9.411361454162165,
+    "final_total_gain_mean": 0.9100994716087977,
+    "final_min_skill_gain_mean": 0.09405299512048562,
+    "final_engagement_mean": 0.7716789293769997,
+    "log_path": "results\\logs\\random.csv"
+  },
+  "greedy": {
+    "final_total_reward_mean": 15.33358891216046,
+    "final_total_gain_mean": 1.4742353528738021,
+    "final_min_skill_gain_mean": 0.1657427585994204,
+    "final_engagement_mean": 0.9669691829341063,
+    "log_path": "results\\logs\\greedy.csv"
+  },
+  "thompson_only": {
+    "final_total_reward_mean": 17.200109387410734,
+    "final_total_gain_mean": 1.6874531735976537,
+    "final_min_skill_gain_mean": 0.005792107929786046,
+    "final_engagement_mean": 0.9713986417129857,
+    "log_path": "results\\logs\\thompson_only.csv"
+  },
+  "dqn_only": {
+    "final_total_reward_mean": 13.455198574622585,
+    "final_total_gain_mean": 1.3085719923178354,
+    "final_min_skill_gain_mean": 0.026057520322501658,
+    "final_engagement_mean": 0.8974050857779322,
+    "log_path": "results\\logs\\dqn_only.csv"
+  },
+  "orchestrator": {
+    "final_total_reward_mean": 18.119352785590536,
+    "final_total_gain_mean": 1.8079379161198934,
+    "final_min_skill_gain_mean": 0.0,
+    "final_engagement_mean": 0.9455756913512177,
+    "log_path": "results\\logs\\orchestrator.csv"
+  }
+}

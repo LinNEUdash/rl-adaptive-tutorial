@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project-specific: keep logs and figures (they are part of the deliverable),
+# but ignore any local experiments not checked in.
+results/scratch/
+results/_tmp/
+*.tmp
+
+# Video files (uploaded to Canvas, not to repo)
+*.mp4
+*.mov
+*.mkv
+
+# Claude Code local state
+.claude/

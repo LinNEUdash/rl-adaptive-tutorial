@@ -1,0 +1,26 @@
+{
+  "dqn_only": {
+    "mean_diff_gain": 0.499365923802058,
+    "t_stat": 4.5099965814175045,
+    "p_value": 1.6366802834923777e-05,
+    "significant_at_0.05": true
+  },
+  "greedy": {
+    "mean_diff_gain": 0.33370256324609127,
+    "t_stat": 3.0380498360242814,
+    "p_value": 0.0029850887907474457,
+    "significant_at_0.05": true
+  },
+  "random": {
+    "mean_diff_gain": 0.8978384445110957,
+    "t_stat": 9.329035657524049,
+    "p_value": 2.0768611413818202e-14,
+    "significant_at_0.05": true
+  },
+  "thompson_only": {
+    "mean_diff_gain": 0.12048474252223973,
+    "t_stat": 1.0401493905532984,
+    "p_value": 0.3004582931405599,
+    "significant_at_0.05": false
+  }
+}
